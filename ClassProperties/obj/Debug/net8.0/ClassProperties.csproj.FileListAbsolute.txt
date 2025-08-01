@@ -1,0 +1,14 @@
+D:\Logu\DotNet\ClassProperties\ClassProperties\bin\Debug\net8.0\ClassProperties.exe
+D:\Logu\DotNet\ClassProperties\ClassProperties\bin\Debug\net8.0\ClassProperties.deps.json
+D:\Logu\DotNet\ClassProperties\ClassProperties\bin\Debug\net8.0\ClassProperties.runtimeconfig.json
+D:\Logu\DotNet\ClassProperties\ClassProperties\bin\Debug\net8.0\ClassProperties.dll
+D:\Logu\DotNet\ClassProperties\ClassProperties\bin\Debug\net8.0\ClassProperties.pdb
+D:\Logu\DotNet\ClassProperties\ClassProperties\obj\Debug\net8.0\ClassProperties.GeneratedMSBuildEditorConfig.editorconfig
+D:\Logu\DotNet\ClassProperties\ClassProperties\obj\Debug\net8.0\ClassProperties.AssemblyInfoInputs.cache
+D:\Logu\DotNet\ClassProperties\ClassProperties\obj\Debug\net8.0\ClassProperties.AssemblyInfo.cs
+D:\Logu\DotNet\ClassProperties\ClassProperties\obj\Debug\net8.0\ClassProperties.csproj.CoreCompileInputs.cache
+D:\Logu\DotNet\ClassProperties\ClassProperties\obj\Debug\net8.0\ClassProperties.dll
+D:\Logu\DotNet\ClassProperties\ClassProperties\obj\Debug\net8.0\refint\ClassProperties.dll
+D:\Logu\DotNet\ClassProperties\ClassProperties\obj\Debug\net8.0\ClassProperties.pdb
+D:\Logu\DotNet\ClassProperties\ClassProperties\obj\Debug\net8.0\ClassProperties.genruntimeconfig.cache
+D:\Logu\DotNet\ClassProperties\ClassProperties\obj\Debug\net8.0\ref\ClassProperties.dll
